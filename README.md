@@ -20,7 +20,8 @@ The AWS version deploys an internet-facing Application Load Balancer in front of
 - CloudWatch collects logs and metrics for the dashboard.
 - EventBridge captures Auto Scaling lifecycle events and publishes plain-English alerts through SNS.
 
-<img width="1672" height="941" alt="AWS-Instance-Inspector-Architecture" src="https://github.com/user-attachments/assets/b5f012e3-7971-4c7d-88e0-d4a1582b65fd" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/878a9f8c-ab25-4502-9745-68a339764b2d" />
+
 
 ---
 
